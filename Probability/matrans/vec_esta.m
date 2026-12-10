@@ -1,0 +1,6 @@
+pi1 =piEst(P1)
+pi3 =piEst(P3)
+pi4 =piEst(P4)
+pi5 =piEst(P5)
+pi6 =piEst(P6)
+pi7 =piEst(P7)
